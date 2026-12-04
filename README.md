@@ -31,3 +31,11 @@
 
 Canonical: https://klient24.online/2gis-dlya-stomatologii.html
 License: MIT
+
+## Связанные гайды Клиент24
+
+- [klient24-besplatnaya-proverka](https://github.com/aitopdxb-lgtm/klient24-besplatnaya-proverka) — гайд из базы Клиент24 (CORE-30)
+- [klient24-brend](https://github.com/aitopdxb-lgtm/klient24-brend) — гайд из базы Клиент24 (CORE-30)
+- [klient24-en-accounting](https://github.com/aitopdxb-lgtm/klient24-en-accounting) — гайд из базы Клиент24 (CORE-30)
+
+Все 30 гайдов: https://aitopdxb-lgtm.github.io/klient24-seo-tools/
